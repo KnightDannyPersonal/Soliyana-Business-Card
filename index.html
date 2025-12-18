@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Digital Card</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
             --primary-color: #2563eb;
@@ -34,7 +35,7 @@
             width: 100%;
             max-width: 400px;
             border-radius: 20px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
             overflow: hidden;
             text-align: center;
             padding-bottom: 30px;
@@ -103,7 +104,7 @@
             box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
             transition: transform 0.2s;
         }
-        
+
         .save-contact:hover {
             transform: scale(1.05);
         }
@@ -135,74 +136,86 @@
         }
 
         /* --- Brand Colors --- */
-        
-        /* Portfolio (Dark Blue/Slate) */
-        .portfolio { background-color: #0f172a; }
-        
-        /* LinkedIn (Blue) */
-        .linkedin { background-color: #0077b5; }
-        
-        /* GitHub (Black/Dark Gray) */
-        .github { background-color: #24292e; }
-        
-        /* Instagram (Gradient) */
-        .instagram { 
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
-        }
-        
-        /* Facebook (Blue) */
-        .facebook { background-color: #1877f2; }
-        
-        /* Telegram (Light Blue) */
-        .telegram { background-color: #0088cc; }
-        
-        /* Email (Red) */
-        .email { background-color: #ea4335; }
 
+        /* Portfolio (Dark Blue/Slate) */
+        .portfolio {
+            background-color: #0f172a;
+        }
+
+        /* LinkedIn (Blue) */
+        .linkedin {
+            background-color: #0077b5;
+        }
+
+        /* GitHub (Black/Dark Gray) */
+        .github {
+            background-color: #24292e;
+        }
+
+        /* Instagram (Gradient) */
+        .instagram {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        /* Facebook (Blue) */
+        .facebook {
+            background-color: #1877f2;
+        }
+
+        /* Telegram (Light Blue) */
+        .telegram {
+            background-color: #0088cc;
+        }
+
+        /* Email (Red) */
+        .email {
+            background-color: #ea4335;
+        }
+
+        /* Letterboxd (Dark/Gunmetal) */
+        .letterboxd {
+            background: linear-gradient(to bottom, #303840, #14181c);
+        }
     </style>
 </head>
+
 <body>
 
     <div class="card-container">
         <div class="header">
-            <img src="#HEADSHOT HERE"  class="profile-img">
+            <img src="Headshot.png" class="profile-img">
         </div>
 
         <div class="content">
-            <h1>FULL NAME</h1>
-            <p class="title">TITLE</p>
-            <p class="bio">CAPTION</p>
+            <h1>Soliyana Mulugeta Gessese</h1>
+            <p class="title">Founder of Club 5 to 7 | MD Candidate | Poet</p>
+            <p class="bio">Whatever caption you want here baby</p>
 
-            <a href="VCF LINK HERE" class="save-contact" onclick="">
+            <a href="https://vcard.link/card/IplT.vcf" class="save-contact" onclick="">
                 <i class="fas fa-user-plus"></i> Save Contact
             </a>
 
             <div class="links-container">
-                <a href="#" class="link-btn portfolio">
-                    <i class="fas fa-globe"></i> View Portfolio
-                </a>
 
-                <a href="#" class="link-btn linkedin">
+                <a href="https://www.linkedin.com/in/soliyana-mulugeta/" class="link-btn linkedin">
                     <i class="fab fa-linkedin"></i> LinkedIn
                 </a>
 
-                <a href="#" class="link-btn github">
-                    <i class="fab fa-github"></i> GitHub
+                <a href="https://letterboxd.com/anayilos/" class="link-btn letterboxd">
+                    <img src="Letterboxd_transparent.png" alt="Letterboxd"
+                        style="width: 24px; height: 24px; object-fit: contain;">
+                    Letterboxd
                 </a>
 
-                <a href="#" class="link-btn instagram">
+                <a href="https://www.instagram.com/yinsaola/" class="link-btn instagram">
                     <i class="fab fa-instagram"></i> Instagram
                 </a>
 
-                <a href="#" class="link-btn telegram">
+                <a href="https://t.me/@Anayilos_M" class="link-btn telegram" target="_blank">
                     <i class="fab fa-telegram"></i> Telegram
                 </a>
 
-                <a href="#" class="link-btn facebook">
-                    <i class="fab fa-facebook"></i> Facebook
-                </a>
-
-                <a href="mailto:EMAIL" class="link-btn email">
+                <a href="mailto:soliyana.mulugeta89@gmail.com" class="link-btn email">
                     <i class="fas fa-envelope"></i> Email Me
                 </a>
             </div>
@@ -210,4 +223,5 @@
     </div>
 
 </body>
+
 </html>
